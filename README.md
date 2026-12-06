@@ -28,5 +28,4 @@ Make biometric data feel personal, beautiful, and understandable — without med
 
 Built by Alayham Almajali (mja2001)
 
-Grok finished responding
-https://devpost.com/software/pulseprint-1cxqin gen - Grok
+
